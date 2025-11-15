@@ -70,7 +70,7 @@ olution**: Typed cache methods with internal `any` for flexibility
 ---
 
 
-### Todos
+## Todos
 
 - [ ] Check forks and implement missing features
 - [ ] Check issues and fix any bugs
