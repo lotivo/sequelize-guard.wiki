@@ -70,6 +70,17 @@ olution**: Typed cache methods with internal `any` for flexibility
 ---
 
 
+### Todos
+
+- [ ] Check forks and implement missing features
+- [ ] Check issues and fix any bugs
+- [ ] Update documentation for TypeScript usage
+- [ ] Update documentation website for Sequelize 6 changes
+- [ ] Update badges for build, coverage, and version
+- [ ] Announce migration in release notes and changelog
+- [ ] Tag new release version 6.x
+
+
 ---
 
 ## References
